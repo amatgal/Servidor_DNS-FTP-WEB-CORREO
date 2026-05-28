@@ -1,0 +1,27 @@
+[ req ]
+default_bits        = 2048
+default_keyfile     = privkey.pem
+distinguished_name  = req_distinguished_name
+attributes          = req_attributes
+req_extensions      = v3_req
+prompt              = no
+
+[ req_distinguished_name ]
+C                      = ES
+ST                     = Granada
+L                      = Granada
+O                      = IES Zaidin-Vergeles
+OU                     = SRI
+CN                     = *.alvaromateos.test
+emailAddress           = webmaster@alvaromateos.test
+
+[ req_attributes ]
+
+[ v3_req ]
+basicConstraints = CA:FALSE
+keyUsage = nonRepudiation, digitalSignature, keyEncipherment
+subjectAltName = @alt_names
+
+[ alt_names ]
+DNS.1 = alvaromateos.test
+DNS.2 = *.alvaromateos.test

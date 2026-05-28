@@ -1,0 +1,10 @@
+$TTL    604800
+@       IN      SOA     srv.alvaromateos.test. root.alvaromateos.test. (
+                              2         ; Serial
+                         604800         ; Refresh
+                          86400         ; Retry
+                        2419200         ; Expire
+                         604800 )       ; Negative Cache TTL
+;
+@       IN      NS      srv.alvaromateos.test.
+10      IN      PTR     srv.alvaromateos.test.
