@@ -12,3 +12,5 @@ srv     IN      A       192.168.56.10
 www     IN      CNAME   srv
 ftp     IN      CNAME   srv
 mail    IN      A       192.168.56.1
+autoconfig  IN  A 192.168.56.1
+autodiscover  IN  A 192.168.56.1
